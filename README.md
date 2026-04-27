@@ -33,7 +33,3 @@ The objective of this project was to:
 <img width="1300" height="732" alt="image" src="https://github.com/user-attachments/assets/4fc125d0-ebc7-40f5-898c-e50106766b86" />
 <img width="1301" height="732" alt="image" src="https://github.com/user-attachments/assets/3c5ab555-cd14-4c1c-a48d-0c0f2560eb69" />
 <img width="1303" height="735" alt="image" src="https://github.com/user-attachments/assets/eae756a4-fbfe-42ee-b07c-04921c08d19a" />
-
-
-
-(Add your screenshot here)
